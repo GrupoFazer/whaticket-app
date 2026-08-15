@@ -1,0 +1,1 @@
+/Users/juansilva/Downloads/drive-download-20260811T033117Z-1-001/whaticket_app/dev-services/node_modules/@embedded-postgres/darwin-arm64/native/bin/postgres "-D" "/Users/juansilva/Downloads/drive-download-20260811T033117Z-1-001/whaticket_app/.local-runtime/postgres" "-p" "5433" "-c" "listen_addresses=127.0.0.1"

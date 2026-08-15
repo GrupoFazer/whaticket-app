@@ -1,0 +1,9 @@
+[phases.build]
+cmds = ["npm install --legacy-peer-deps", "npm run build"]
+
+[phases.start]
+cmds = ["npm run dev:server"]
+
+[variables]
+NODE_ENV = "production"
+PORT = "8080"
